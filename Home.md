@@ -17,8 +17,9 @@ All the commands are shown in this snippet.
 
 <img width="836" alt="snippet_1" src="https://github.com/user-attachments/assets/b91d5c0f-bf81-4f19-ab6f-076b5ec2c76c">
 
+Run run_synthesis to get the RTL letlist.
 
-
+<img width="908" alt="snippet_2" src="https://github.com/user-attachments/assets/30e049dc-3664-46a7-8273-2aada255f5c6">
 
 
 
