@@ -22,6 +22,13 @@ Run run_synthesis to get the RTL letlist.
 <img width="908" alt="snippet_2" src="https://github.com/user-attachments/assets/30e049dc-3664-46a7-8273-2aada255f5c6">
 
 
+Th flop count ratio from the report is shown in below
+
+ 
+<img width="218" alt="image" src="https://github.com/user-attachments/assets/f0facef7-fddd-429f-9821-8cd1d61f5393">
+
+The ratio is 1613/14876 and it is 0.108
+
 
 
 
